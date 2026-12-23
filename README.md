@@ -10,6 +10,10 @@ B.Tech in AI and Machine Learning, 2026. Based in Chennai, India, and open to re
 An AI agent that checks UAE supplier invoices, investigates anything odd, and waits for a person to decide. On 60 unseen, made-up invoices it stopped all 40 bad ones and passed 19 of the 20 good ones. Fixed rules alone passed 8.<br>
 `Python` `LangGraph` `NVIDIA Nemotron` `FastAPI`
 
+**[Data detective](https://github.com/sharonxavi/data-detective)**<br>
+An AI agent that finds out why a sales number moved, and has to prove the cause before naming it. On 48 unseen cases it got 38 right, against 30 for the same AI without investigating. A fixed checklist got 40, and the project explains why.<br>
+`Python` `LangGraph` `MCP` `DuckDB` `FastAPI`
+
 **[COREP own funds assistant](https://github.com/sharonxavi/corep-rag-assistant)**<br>
 Describe a bank's capital in plain English, and it fills in the regulator's template and quotes the rule behind every number. In a small test of 20 new scenarios, it filled 16 of 17 entries correctly, accepted no wrong ones, and held back all 10 amounts that needed a person to check.<br>
 `Python` `RAG` `Gemini` `BM25` `embeddings`
