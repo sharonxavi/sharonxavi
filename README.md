@@ -2,6 +2,8 @@
 
 I build AI applications end to end: the search, the model, the API and the screen. I like AI you can check, so my projects show their sources, compare against a simple baseline, and say where they fail.
 
+**See my portfolio: [sharonxavi.github.io](https://sharonxavi.github.io/)**
+
 B.Tech in AI and Machine Learning, 2026. Based in Chennai, India, and open to relocation. Say hello on [LinkedIn](https://www.linkedin.com/in/sharon-xavier-b6a2a0291) or by [email](mailto:sharonxavi2105@gmail.com).
 
 ## Start here
